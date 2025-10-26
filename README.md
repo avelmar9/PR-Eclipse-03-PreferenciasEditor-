@@ -44,7 +44,7 @@
 
 ---
 
-## 💡 Conclusión
+## Conclusión
 La opción más útil es **Save Actions**, porque mantiene el código ordenado y limpio automáticamente, sin tener que formatear manualmente.
 
 ---
